@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221000%22%20height%3D%221000%22%20viewBox%3D%220%200%20100%20100%22%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%20fill%3D%22%23f1e4c8%22%20stroke%3D%22%233b2a1a%22%20stroke-width%3D%224%22/%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2238%22%20fill%3D%22none%22%20stroke%3D%22%23a8472b%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%223%203%22/%3E%0A%20%20%3Cpath%20d%3D%22M26%2030h30l14%2014v28H26z%22%20fill%3D%22%23fbf3de%22%20stroke%3D%22%233b2a1a%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22/%3E%0A%20%20%3Cpath%20d%3D%22M56%2030v14h14%22%20fill%3D%22%23e2cfa5%22%20stroke%3D%22%233b2a1a%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22/%3E%0A%20%20%3Crect%20x%3D%2234%22%20y%3D%2252%22%20width%3D%228%22%20height%3D%228%22%20fill%3D%22%23a8472b%22/%3E%0A%20%20%3Crect%20x%3D%2242%22%20y%3D%2260%22%20width%3D%228%22%20height%3D%228%22%20fill%3D%22%233f6b66%22/%3E%0A%20%20%3Crect%20x%3D%2250%22%20y%3D%2252%22%20width%3D%228%22%20height%3D%228%22%20fill%3D%22%23d6a33a%22/%3E%0A%20%20%3Crect%20x%3D%2258%22%20y%3D%2260%22%20width%3D%228%22%20height%3D%228%22%20fill%3D%22%23a8472b%22/%3E%0A%3C/svg%3E%0A">
-<meta property="og:image" content="https://a123784.github.io/ppp/logo.svg">
+<meta property="og:image" content="https://a123784.github.io/sdd/logo.svg">
 <!-- SEO: title (brand first, ~54 characters) -->
 <title>Paper &amp; Pixel — PPTs, Docs, Cards &amp; Wallpapers from ₹6</title>
 
@@ -12,13 +12,13 @@
 <meta name="description" content="Paper &amp; Pixel: vintage-style PPTs from ₹6, Excel &amp; Word docs from ₹10, Insta inspos from ₹15, cards from ₹9 and ultra HD wallpapers from ₹19.">
 
 <!-- SEO: canonical URL — REPLACE with your real website address -->
-<link rel="canonical" href="https://a123784.github.io/ppp/">
+<link rel="canonical" href="https://a123784.github.io/sdd/">
 
 <!-- Open Graph (social media + Google site name) -->
 <meta property="og:site_name" content="Paper &amp; Pixel">
 <meta property="og:title" content="Paper &amp; Pixel — PPTs, Docs, Cards &amp; Wallpapers from ₹6">
 <meta property="og:description" content="Vintage-style PPTs, Excel &amp; Word docs, Insta inspos, cards and ultra HD wallpapers. Prices start at just ₹6.">
-<meta property="og:url" content="https://a123784.github.io/ppp/">
+<meta property="og:url" content="https://a123784.github.io/sdd/">
 <meta property="og:type" content="website">
 
 <!-- Google site name: WebSite schema (JSON-LD) — REPLACE the url with your real address -->
@@ -28,7 +28,7 @@
   "@type": "WebSite",
   "name": "Paper & Pixel",
   "alternateName": ["Paper and Pixel", "PaperAndPixel"],
-  "url": "https://a123784.github.io/ppp/"
+  "url": "https://a123784.github.io/sdd/"
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -533,7 +533,7 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
 (function(){
   var MAIL = "saachigupta52@gmail.com";
   // Google Apps Script web app that stores inquiries + feedback (Google Sheet)
-  var SHEET_URL = "hhttps://script.google.com/macros/s/AKfycbz3EB-pWlsHJtkbPEBEDVcFBgH1R3FddWS9jvBzF51mjo-E8dWc5jtxP7X3tvFoDak1/exec";
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbxdL1hYkcoUdxuvK9PImnRrYwavOLWS6a_SqoseqFrWnNcqZiePw0U1naYz7NDWVlWU/exec";
   window.ppLast = null;
   window.ppSheet = function(data){
     if(!SHEET_URL) return false;
@@ -604,7 +604,7 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
 
   function logInquiry(v){
     window.ppLast = v;
-    window.ppSheet({type:'inquiry', name:v.name, phone:v.phone, email:v.email, orderType:el('iService').value, deadline:el('iDeadline').value, details:el('iDetails').value.trim()});).value, deadline:el('iDeadline').value, details:el('iDetails').value.trim(), requirements:el('iDetails').value.trim()});
+    window.ppSheet({type:'inquiry', name:v.name, phone:v.phone, email:v.email, service:el('iService').value, itemType:el('iService').value, deadline:el('iDeadline').value, details:el('iDetails').value.trim(), requirements:el('iDetails').value.trim()});
   }
 
   f.addEventListener('submit', function(e){

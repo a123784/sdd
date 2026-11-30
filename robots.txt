@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a123784.github.io/sdd/sitemap.xml
